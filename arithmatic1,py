@@ -1,0 +1,26 @@
+# a = 5
+# b = 2
+# print(a+b)
+# print(a-b)
+# print(a*b)
+# print(a/b)
+# print(a%b)
+# print(a**b)
+#Relational operator example
+# a=4
+# b=6
+# print(a==b)
+# print(a!=b)
+# print(a>b)
+# print(a>=b)
+# print(a<=b)
+#Assignment operator
+# num = 102
+# # num = num+411
+# num %=12
+# print("num :",num)
+#logical operator 
+val1 = True
+val2 = False
+print("And operator :",val1 and val2)
+print("OR operator :",val1 or val2)
